@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.16.1 (2026-03-08)
+
+Full Changelog: [v2.16.0...v2.16.1](https://github.com/anthropics/anthropic-sdk-java/compare/v2.16.0...v2.16.1)
+
+### Chores
+
+* **internal:** codegen related update ([a293049](https://github.com/anthropics/anthropic-sdk-java/commit/a293049d665ddc9fc6ab9b92f752d72d128ed981))
+
 ## 2.16.0 (2026-03-06)
 
 Full Changelog: [v2.15.0...v2.16.0](https://github.com/anthropics/anthropic-sdk-java/compare/v2.15.0...v2.16.0)
